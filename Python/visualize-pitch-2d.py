@@ -1,8 +1,10 @@
+import utils.session
 import serial
 import matplotlib.pyplot as plt
 import matplotlib.animation as animation
 from collections import deque
 
+import utils.transport
 PORT = 'COM17'
 BAUD = 115200
 WINDOW = 200
